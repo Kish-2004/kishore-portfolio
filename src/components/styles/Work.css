@@ -1,0 +1,238 @@
+/* --- Global & Section Setup --- */
+.work-section {
+  transition: 0s;
+  min-height: auto;
+  height: auto;
+  box-sizing: border-box;
+  will-change: transform;
+}
+
+.work-container {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  align-content: stretch;
+  padding-top: 40px;
+}
+
+.work-section h2 {
+  font-size: 48px;
+  margin-top: 40px;
+  padding-bottom: 20px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.work-section h2 > span {
+  color: var(--accentColor);
+}
+
+/* --- Horizontal Scroll Container --- */
+.work-flex {
+  width: 100%;
+  display: flex;
+  height: 100%;
+  margin-left: -80px;
+  padding-right: 120px;
+  position: relative;
+}
+
+.work-flex::before,
+.work-flex::after {
+  content: "";
+  width: calc(50000vw);
+  height: 1px;
+  background-color: #363636;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+}
+
+.work-flex::after {
+  top: 100%;
+}
+
+/* --- Project Card (The Box) --- */
+.work-box {
+  display: grid;
+  grid-template-columns: 45% 55%; /* Balanced side-by-side */
+  gap: 35px;
+  align-items: center;
+  padding: 20px 40px;
+  width: 85vw;
+  min-width: 85vw;
+  height: 100%;
+  box-sizing: border-box;
+  border-right: 1px solid #363636;
+  flex-shrink: 0;
+}
+
+/* Ensure even boxes stay in grid layout, not column */
+.work-flex .work-box:nth-child(even) {
+  display: grid;
+  flex-direction: row; 
+}
+
+/* --- Text Content Area --- */
+.work-info {
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Tight vertical spacing */
+}
+
+.work-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.work-title h3 {
+  min-width: 60px;
+  font-size: 50px;
+  font-weight: 700;
+  color: var(--accentColor);
+  margin: 0;
+}
+
+.work-title h4 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.project-category {
+  color: #b78cff;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.project-description {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 5px 0;
+}
+
+.work-info h5 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #fff;
+}
+
+/* --- Tags & Buttons --- */
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tech-tag {
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 20px;
+  background: rgba(196, 129, 255, 0.15);
+  border: 1px solid rgba(196, 129, 255, 0.3);
+  color: #fff;
+  font-size: 12px;
+}
+
+.project-btn {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 10px 22px;
+  background: var(--accentColor);
+  color: #000;
+  font-weight: 600;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.project-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(194, 164, 255, 0.4);
+}
+
+/* --- Image Handling --- */
+.work-image {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.work-image img {
+  width: 100%;
+  max-width: 600px;
+  max-height: 400px; /* Limits height to save vertical space */
+  object-fit: contain;
+}
+
+/* --- Responsive Adjustments --- */
+
+/* Laptops / Smaller Screens */
+@media only screen and (max-height: 800px) {
+  .work-section h2 { font-size: 45px; }
+  .work-image img { max-height: 300px; }
+  .work-box { padding: 10px 80px; }
+  .project-description { font-size: 14px; }
+}
+
+/* Tablets */
+@media only screen and (max-width: 1400px) {
+  .work-box { width: 500px; padding: 40px; }
+  .work-flex { margin-left: 0; padding-right: 0; }
+  .work-title h3 { font-size: 35px; }
+}
+
+/* Mobile: Vertical Stack */
+@media only screen and (max-width: 768px) {
+  .work-flex { flex-direction: column; }
+  .work-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 30px 20px;
+    border-right: none;
+    border-bottom: 1px solid #363636;
+  }
+  .work-image img { max-height: 250px; margin-top: 10px; }
+}
+
+/* See All Works CTA */
+.work-box-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: none;
+}
+
+.see-all-works {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.see-all-btn {
+  padding: 15px 35px;
+  background: var(--accentColor);
+  color: #000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.work-image img {
+  transition: transform 0.4s ease;
+}
+
+.work-image img:hover {
+  transform: scale(1.03);
+}
