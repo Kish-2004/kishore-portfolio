@@ -10,7 +10,7 @@ export const config = {
     fullName: "Kishore Kumar R",
     title: "Software Engineer",
     tagline:
-      "Building scalable applications, intelligent automation systems, and modern cloud-native software solutions.",
+      "Building scalable backend systems, production-ready applications, and AI-powered solutions that solve real-world problems.",
   },
 
   // ── Contact & Social Links ───────────────────────────────
@@ -33,45 +33,77 @@ export const config = {
   about: {
     title: "About Me",
     description:
-      "I am a Software Engineer Intern at ACT Global India specializing in Java, Spring Boot, React, Angular, and Microservices. I build scalable full-stack applications, cloud-native solutions, and AI-powered systems using Generative AI, RAG, Gemini AI, and Computer Vision. Passionate about solving real-world problems through software engineering, I am actively seeking opportunities as a Software Engineer, Backend Developer, or Java Full-Stack Developer.",
+      "Software Engineer with 1+ year of experience developing production-ready applications using Java, Spring Boot, React, Angular, and SQL. Currently working at Technoviax Technology Pvt. Ltd., building enterprise applications, backend services, and AI-powered solutions while coordinating 4–5 interns. Previously completed a 13-month internship at ACT Global India, contributing to microservices, OCR automation, and cloud deployments."
   },
 
   // ── What I Do (Skills Sections) ──────────────────────────
   skills: {
     develop: {
-      title: "BACKEND & FULL-STACK",
-      description: "Scalable backend services & full-stack applications",
+      title: "BACKEND & FULL-STACK DEVELOPMENT",
+      description:
+        "Building scalable backend services and production-ready applications",
       details:
-        "Building production-ready backend services and REST APIs using Java, Spring Boot, and Microservices. Implementing full-stack features with React, Angular, MySQL, PostgreSQL, Docker, and Azure — improving performance and user workflows by 30%.",
+        "Developing production-ready REST APIs, backend business logic, and microservices using Java, Spring Boot, and Hibernate/JPA. Building responsive full-stack applications using React.js and Angular, integrating MySQL and PostgreSQL databases, and supporting deployment workflows using Docker, Azure, and CI/CD pipelines.",
       tools: [
         "Java",
         "Spring Boot",
-        "Microservices",
-        "React",
-        "Angular",
         "REST APIs",
-        "Hibernate",
+        "Microservices",
+        "Hibernate/JPA",
+        "React.js",
+        "Angular",
+        "JavaScript",
+        "Python",
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
         "Docker",
         "Azure",
+        "Git",
+        "GitHub",
         "CI/CD",
       ],
     },
+
     design: {
       title: "AI & INTELLIGENT SYSTEMS",
-      description: "AI-powered automation & intelligent software solutions",
+      description:
+        "Integrating AI, OCR, computer vision, and intelligent automation",
       details:
-        "Integrating Generative AI, OCR, Gemini AI, and YOLO for intelligent automation and vehicle damage analysis achieving 95% detection accuracy. Building RAG pipelines, LLM-powered chatbots, and vector-search-based systems for semantic query processing.",
+        "Building AI-powered applications using Gemini AI, Large Language Models, Retrieval-Augmented Generation (RAG), and vector databases. Integrating OCR-based document processing and YOLO-based object detection and image segmentation into real-world applications for insurance automation and intelligent document workflows.",
       tools: [
         "Generative AI",
         "LLMs",
-        "RAG",
+        "RAG Pipelines",
         "Gemini AI",
         "YOLO",
+        "Computer Vision",
+        "OCR",
+        "Apache Tika",
         "Python",
         "ChromaDB",
         "Ollama",
-        "OCR",
-        "JWT",
+        "Prompt Engineering",
+        "Vector Search",
+      ],
+    },
+
+    fundamentals: {
+      title: "CORE COMPUTER SCIENCE",
+      description: "Strong engineering fundamentals and problem-solving skills",
+      details:
+        "Applying software engineering fundamentals, object-oriented programming, data structures and algorithms, database management, operating systems, computer networks, and low-level system design to build maintainable applications.",
+      tools: [
+        "OOP",
+        "Data Structures & Algorithms",
+        "DBMS",
+        "Operating Systems",
+        "Computer Networks",
+        "System Design (LLD)",
+        "Unit Testing",
+        "Debugging",
+        "Code Reviews",
+        "Agile / Scrum",
       ],
     },
   },
@@ -79,34 +111,41 @@ export const config = {
   // ── Career / Experience Timeline ─────────────────────────
   experiences: [
     {
-      position: "Software Engineer Intern",
-      company: "ACT Global India",
-      period: "06/2025 - Present",
+      position: "Software Engineer",
+      company: "Technoviax Technology Pvt. Ltd.",
+      period: "Jul 2026 - Present",
+      location: "Delhi, India (Remote)",
       description:
-        "Developing enterprise applications, backend services, REST APIs, and AI-powered solutions using Java, Spring Boot, Microservices, Generative AI, Gemini AI, OCR, and Computer Vision technologies.",
+        "Developing Spring Boot APIs and microservices for SurveyMaster, an insurance platform serving 50+ clients. Building OCR workflows, React/Angular modules, and database integrations. Coordinating 4–5 interns and supporting production debugging, testing, and deployments.",
     },
+
     {
-      position: "Full-Stack Development",
-      company: "Learning & Project Development",
-      period: "2024 - 2025",
+      position: "Software Engineering Intern",
+      company: "ACT Global India Pvt. Ltd.",
+      period: "Jun 2025 - 30 Jun 2026",
+      location: "Delhi, India",
       description:
-        "Built multiple full-stack applications using React, Angular, Spring Boot, MySQL, PostgreSQL, Docker, and Azure while gaining hands-on experience in modern software architecture.",
+        "Completed a 13-month internship developing Java/Spring Boot APIs, microservices, and React/Angular modules. Built 25+ application pages, implemented OCR document processing, and contributed to enterprise, government, and insurance projects.",
     },
+
     {
       position: "B.E. Computer Science & Engineering",
       company: "University College of Engineering, Villupuram",
       period: "2022 - 2026",
+      location: "Villupuram, Tamil Nadu, India",
       description:
-        "Pursuing Computer Science Engineering with a CGPA of 8.22. Focused on Software Development, Cloud Computing, Databases, and Artificial Intelligence while building real-world applications.",
+        "Graduated with a Bachelor of Engineering in Computer Science and Engineering from Anna University with a CGPA of 8.2/10 and no backlogs. Focused on software development, data structures and algorithms, databases, cloud computing, and artificial intelligence while developing real-world applications.",
     },
+
     {
       position: "Started Programming Journey",
       company: "Self-Learning",
-      period: "2021",
+      period: "2021 - Present",
       description:
-        "Started learning Java, Python, Data Structures, Algorithms, and Web Development fundamentals, building a strong foundation in software engineering.",
+        "Started learning programming with Java and Python, building a foundation in object-oriented programming, data structures, algorithms, and web development. Continued developing practical full-stack applications and exploring backend engineering, microservices, cloud technologies, and AI-powered solutions.",
     },
   ],
+
   // ── Projects ─────────────────────────────────────────────
   projects: [
     {
